@@ -1,13 +1,29 @@
+# Python
+venv/
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Node
 node_modules/
 frontend/dist/
-backend/venv/
-backend/.venv/
-*.egg-info/
-pgdata/
+
+# Env & secrets
 .env
 .env.local
+.env.*.local
+
+# Database / runtime
+pgdata/
 *.log
+
+# IDE
 .DS_Store
 .idea/
 .vscode/
+
+# Legacy (optional local)
 legacy/
