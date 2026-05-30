@@ -1,0 +1,10 @@
+May 30 10:15:01 server sshd[1234]: Failed password for invalid user admin from 185.220.101.45 port 22 ssh2
+May 30 10:15:02 server sshd[1234]: Failed password for root from 103.152.112.162 port 22 ssh2
+May 30 10:15:05 server sshd[1234]: Failed password for invalid user oracle from 45.155.205.233 port 22 ssh2
+May 30 10:16:01 server sudo: unauthorized user attempted privilege escalation
+May 30 10:17:22 server kernel: UFW BLOCK IN=eth0 OUT= MAC= SRC=185.220.101.45 DST=192.168.1.10
+May 30 10:18:00 server named[5678]: Suspicious DNS query: malware-c2.example.com
+May 30 10:19:30 server sshd[2345]: Accepted publickey for ubuntu from 192.168.1.50 port 54321
+May 30 10:20:01 server CRON[3456]: (root) CMD (/usr/bin/certbot renew)
+May 30 10:21:15 server sshd[4567]: Invalid user deploy from 203.0.113.42 port 22
+May 30 10:22:00 server systemd[1]: Started CyberGuard AI monitoring service
